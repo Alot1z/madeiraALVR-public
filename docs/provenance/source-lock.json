@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-29T17:31:36.737Z",
+  "destination": {
+    "repository": "Alot1z/madeiraALVR",
+    "visibility": "private",
+    "gitRoot": "."
+  },
+  "sourceSnapshots": [
+    {
+      "id": "madeira",
+      "includedPath": "sources/madeira",
+      "ref": "main",
+      "originRepo": "https://github.com/Alot1z/madeira-trollstore.git",
+      "upstreamRepo": "https://github.com/willfaust/Madeira.git",
+      "commit": "279fd0f83170425db002fe25d6bd62f6355f497d",
+      "snapshotMode": "git-snapshot-plus-selected-local-worktree-files"
+    },
+    {
+      "id": "alvr",
+      "includedPath": "sources/alvr",
+      "ref": "main",
+      "originRepo": "https://github.com/alvr-org/ALVR.git",
+      "upstreamRepo": "https://github.com/alvr-org/ALVR.git",
+      "commit": "d20d507b1f7184702f59f93730c1ffeaa14e8df5",
+      "snapshotMode": "git-snapshot-without-git-metadata"
+    }
+  ],
+  "directSubmodules": [
+    {
+      "path": "sources/madeira/FEX",
+      "url": "https://github.com/willfaust/FEX.git",
+      "branch": "ios-port-2607",
+      "commit": "f59cab95659e8add0c88f0c76ec1cf483c536dbf",
+      "vendored": true,
+      "status": "vendored-source-snapshot-without-nested-git-metadata"
+    },
+    {
+      "path": "sources/madeira/wine",
+      "url": "https://github.com/willfaust/wine.git",
+      "branch": "madeira-lgpl",
+      "commit": "9129e9684daaeae70da9435e7c6060e59392634e",
+      "vendored": true,
+      "status": "vendored-source-snapshot-without-nested-git-metadata"
+    },
+    {
+      "path": "sources/madeira/dxmt",
+      "url": "https://github.com/willfaust/dxmt.git",
+      "branch": "ios-port",
+      "commit": "128b297c6e9a00014408dc68b4c2c2373b5813de",
+      "vendored": true,
+      "status": "vendored-source-snapshot-without-nested-git-metadata"
+    },
+    {
+      "path": "sources/madeira/madeira-dock",
+      "url": "https://github.com/willfaust/madeira-dock.git",
+      "branch": "main",
+      "commit": "72558e416a390f3669457930f09a389e54f49556",
+      "vendored": true,
+      "status": "vendored-source-snapshot-without-nested-git-metadata"
+    },
+    {
+      "path": "sources/alvr/openvr",
+      "url": "https://github.com/ValveSoftware/openvr.git",
+      "commit": "0924064316de3effbcd1acf1e309182a2deb1c05",
+      "vendored": true,
+      "status": "vendored-source-snapshot-without-nested-git-metadata"
+    }
+  ],
+  "nestedSubmodules": [
+    {
+      "path": "sources/madeira/FEX/External/Catch2",
+      "url": "https://github.com/catchorg/Catch2.git",
+      "commit": "b3fb4b9feafcd8d91c5cb510a4775143fdbef02f",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/Vulkan-Headers",
+      "url": "https://github.com/KhronosGroup/Vulkan-Headers.git",
+      "commit": "450bd2232225d6c7728a4108055ac2e37cef6475",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/drm-headers",
+      "url": "https://github.com/FEX-Emu/drm-headers.git",
+      "commit": "3e49836995c1dcb3df709440ad2f270b569c6a5f",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/fex-gcc-target-tests-bins",
+      "url": "https://github.com/FEX-Emu/fex-gcc-target-tests-bins.git",
+      "commit": "442678a134e2d25e759c430cca32e06e9e142f1f",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/fex-gvisor-tests-bins",
+      "url": "https://github.com/FEX-Emu/fex-gvisor-tests-bins.git",
+      "commit": "71349ae6d14ac2e3e792730e240aecd8076cee6c",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/fex-posixtest-bins",
+      "url": "https://github.com/FEX-Emu/fex-posixtest-bins.git",
+      "commit": "9ae29638f8000c1603f16385ed1cf6c4c23ee414",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/fmt",
+      "url": "https://github.com/fmtlib/fmt.git",
+      "commit": "407c905e45ad75fc29bf0f9bb7c5c2fd3475976f",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/jemalloc_glibc",
+      "url": "https://github.com/FEX-Emu/jemalloc.git",
+      "commit": "8436195ad5e1bc347d9b39743af3d29abee59f06",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/range-v3",
+      "url": "https://github.com/ericniebler/range-v3.git",
+      "commit": "ca1388fb9da8e69314dda222dc7b139ca84e092f",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/rpmalloc",
+      "url": "https://github.com/willfaust/rpmalloc.git",
+      "commit": "812c2b9cf4310ffacf14e6b64066e78ab0c394b5",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/tracy",
+      "url": "https://github.com/wolfpld/tracy",
+      "commit": "650c98ece70da9e155e7ba1c2b3ee16004aae118",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/unordered_dense",
+      "url": "https://github.com/martinus/unordered_dense.git",
+      "commit": "3234af2c03549bc85656bfd3a86993bf1cd8aef1",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/vixl",
+      "url": "https://github.com/FEX-Emu/vixl.git",
+      "commit": "5f418449c48f6ca3ad37c47ec632f17a561c0580",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/xxhash",
+      "url": "https://github.com/Cyan4973/xxHash.git",
+      "commit": "e626a72bc2321cd320e953a0ccf1584cad60f363",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/zydis",
+      "url": "https://github.com/zyantific/zydis.git",
+      "commit": "9bfadd6a55fc92dbd37fa3ba089bf8b36622df4f",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/Source/Common/cpp-optparse",
+      "url": "https://github.com/Sonicadvance1/cpp-optparse",
+      "commit": "9f94388a339fcbb0bc95c17768eb786c85988f6e",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/dxmt/external/nvapi",
+      "url": "https://github.com/NVIDIA/nvapi.git",
+      "commit": "d08488fcc82eef313b0464db37d2955709691e94",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/dxmt/include/native/directx",
+      "url": "https://github.com/misyltoad/mingw-directx-headers",
+      "commit": "9df86f2341616ef1888ae59919feaa6d4fad693d",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    }
+  ],
+  "localWorktree": {
+    "sourceAlias": "Alot1z/madeira-trollstore local working tree",
+    "baseCommit": "279fd0f83170425db002fe25d6bd62f6355f497d",
+    "trackedChangesExcluded": [
+      "README.md",
+      ".gitignore"
+    ],
+    "includedFiles": [
+      {
+        "path": "sources/madeira/artifacts/patches/README.md",
+        "sha256": "61eff5c6b32432302e4fecd38959f4f0752ee5af9b3725acadb531cef88a4934",
+        "originState": "source-worktree-untracked",
+        "reason": "Local source-worktree file included in the requested Madeira source snapshot."
+      },
+      {
+        "path": "sources/madeira/builder/Dockerfile",
+        "sha256": "6af3b634ea8102f2cd0c45fd76f0321a8e29d4d435f54f7131e809c2fb1f1f21",
+        "originState": "source-worktree-untracked",
+        "reason": "Local source-worktree file included in the requested Madeira source snapshot."
+      },
+      {
+        "path": "sources/madeira/docs/ARTIFACTS.md",
+        "sha256": "3a6e0a371cba383b157d8dcf818378c1106303811d6decc04cefe353393a195a",
+        "originState": "source-worktree-untracked",
+        "reason": "Local source-worktree file included in the requested Madeira source snapshot."
+      },
+      {
+        "path": "sources/madeira/docs/DEVICE-MATRIX.md",
+        "sha256": "cfa99ce9ec4a7a7445d1435b2403bab11df7098323a7dc03a43783a1c2dd08cd",
+        "originState": "source-worktree-untracked",
+        "reason": "Local source-worktree file included in the requested Madeira source snapshot."
+      },
+      {
+        "path": "sources/madeira/docs/MADEIRA-IPA-STATUS.md",
+        "sha256": "f872e302e116762e76122575bc58a6186cfc62b2113bfd6e620e02ecdc76577b",
+        "originState": "source-worktree-untracked",
+        "reason": "Local source-worktree file included in the requested Madeira source snapshot."
+      },
+      {
+        "path": "sources/madeira/docs/PHOTOCRAFT-TROLLSTORE.md",
+        "sha256": "2ae682db49750d52111343bf811bd06719c31f8e436eb0666551a67f54bb24f0",
+        "originState": "source-worktree-untracked",
+        "reason": "Local source-worktree file included in the requested Madeira source snapshot."
+      },
+      {
+        "path": "sources/madeira/docs/UPSTREAM-STATE.md",
+        "sha256": "26b48485b4969a05a55038ec6b152f53f55c73805120a82ab908698263de9cae",
+        "originState": "source-worktree-untracked",
+        "reason": "Local source-worktree file included in the requested Madeira source snapshot."
+      },
+      {
+        "path": "sources/madeira/docs/wine-lgpl-provenance.md",
+        "sha256": "fc572f05e5562149251f806d6f721c0748c58debb00145f962a5e2a774398534",
+        "originState": "sanitized-local-overlay",
+        "reason": "Updated the heading to reflect adoption of the LGPL branch while preserving the explicit pending ownership confirmation."
+      },
+      {
+        "path": "sources/madeira/LICENSE-EXCEPTION.md",
+        "sha256": "563b0be7334b913a19e6955e1f954fbfd1be43e64b531fbe40dd9ae1a34297c3",
+        "originState": "sanitized-local-overlay",
+        "reason": "Clarified that the pinned Wine submodule is the LGPL branch and is outside the GPL converter exception; the earlier GPL-converted branch is not included."
+      },
+      {
+        "path": "sources/madeira/manifests/fork.manifest.json",
+        "sha256": "2d799f1e8b8c4c3fb6a1cb2f5d682106dab836cce589414f4a212068f172a0e8",
+        "originState": "source-worktree-untracked",
+        "reason": "Local source-worktree file included in the requested Madeira source snapshot."
+      },
+      {
+        "path": "sources/madeira/scripts/build-ipa.ps1",
+        "sha256": "4dd30b4fafe2574aacde7036976220cbc60cae13aae050dd1e2aa09bbe1cc7b0",
+        "originState": "source-worktree-untracked",
+        "reason": "Local source-worktree file included in the requested Madeira source snapshot."
+      },
+      {
+        "path": "sources/madeira/scripts/clone-upstream.ps1",
+        "sha256": "956263bb3349d90993dfcae3632749ee96527f9f3891995bf9016f2c6291708e",
+        "originState": "sanitized-local-overlay",
+        "reason": "Portable example path; removed machine-specific workspace path."
+      },
+      {
+        "path": "sources/madeira/scripts/container/build-trollstore-ipa.sh",
+        "sha256": "6dbb71d83ad1100dbe2032887e7e2b93f94b0c5f270cfa1422186cf241ffd2a2",
+        "originState": "source-worktree-untracked",
+        "reason": "Local source-worktree file included in the requested Madeira source snapshot."
+      },
+      {
+        "path": "sources/madeira/scripts/package-trollstore.ps1",
+        "sha256": "a3bba51ad38628016fae4437d3062a456d2b51b6d4ce64d0093a3860c975fe1c",
+        "originState": "sanitized-local-overlay",
+        "reason": "Removed machine-specific Storytold default; requires an explicit path."
+      },
+      {
+        "path": "sources/madeira/scripts/status.ps1",
+        "sha256": "b2486852462dc41a72802ba43f88214337ffa2a502df67b721aadc9f2959265f",
+        "originState": "source-worktree-untracked",
+        "reason": "Local source-worktree file included in the requested Madeira source snapshot."
+      },
+      {
+        "path": "sources/madeira/scripts/sync-upstream.ps1",
+        "sha256": "828ec846cd7883efb68cbeeec707bcf6ff6623b06a9f2512ee56ed921fff2de6",
+        "originState": "source-worktree-untracked",
+        "reason": "Local source-worktree file included in the requested Madeira source snapshot."
+      },
+      {
+        "path": "sources/madeira/scripts/verify-ipa.ps1",
+        "sha256": "a967375a86b8c7de4e329cd289f8dad2b7b27002212ba38a3acc9ceff2d6600b",
+        "originState": "source-worktree-untracked",
+        "reason": "Local source-worktree file included in the requested Madeira source snapshot."
+      },
+      {
+        "path": "sources/madeira/scripts/verify-trollstore-ipa.py",
+        "sha256": "8a36d042d0a4bb34eccbd132ca2fa43ee07497eb1fd9f5f09fa3e396a5477fe6",
+        "originState": "source-worktree-untracked",
+        "reason": "Local source-worktree file included in the requested Madeira source snapshot."
+      },
+      {
+        "path": "sources/madeira/THIRD-PARTY-NOTICES.md",
+        "sha256": "3bfb9051bb1897aa54f63b5ad373b62e3b8308d1db83ecebce83311e7113d915",
+        "originState": "sanitized-local-overlay",
+        "reason": "Reconciled the stale parent Wine license row with the pinned madeira-lgpl submodule and its branch-specific LGPL-2.1-or-later notice."
+      },
+      {
+        "path": "sources/madeira/TROLLSTORE.md",
+        "sha256": "7137ab5a44326c3c4a0abf1b254f41dd84970d5094b816edc6987466ce8c21e4",
+        "originState": "source-worktree-untracked",
+        "reason": "Local source-worktree file included in the requested Madeira source snapshot."
+      },
+      {
+        "path": "sources/madeira/trollstore/fakesign.sh",
+        "sha256": "43c6ab431a681ee44bd472bda4d7a4f7875b273542c20abe1efeee3bf060ebdb",
+        "originState": "source-worktree-untracked",
+        "reason": "Local source-worktree file included in the requested Madeira source snapshot."
+      },
+      {
+        "path": "sources/madeira/trollstore/README.md",
+        "sha256": "11d7244375d7a348207c0a5d36e699842b9e9ce046536bb0102d893c1c983507",
+        "originState": "source-worktree-untracked",
+        "reason": "Local source-worktree file included in the requested Madeira source snapshot."
+      },
+      {
+        "path": "sources/madeira/trollstore/verify-ipa.sh",
+        "sha256": "123a525687c4fb2d057104643682c68527be1d2539141c0885be25f700e1f728",
+        "originState": "source-worktree-untracked",
+        "reason": "Local source-worktree file included in the requested Madeira source snapshot."
+      }
+    ],
+    "excludedLocalOnly": [
+      {
+        "path": ".AgentGuiding/**",
+        "reason": "Local agent state and handoff material; not product source."
+      },
+      {
+        "path": "docs/evidence/**",
+        "reason": "Local verification evidence; summarized in build/test documentation instead of importing raw machine evidence."
+      },
+      {
+        "path": "thread-Universal Windows EXE Compatibility Layer-103db2da-d20.md",
+        "reason": "Conversation transcript; not product source."
+      },
+      {
+        "path": "artifacts/ipa/**",
+        "reason": "Binary build artifacts; repository scope is source, tests, and documentation."
+      }
+    ]
+  },
+  "upstreamPolicy": {
+    "upstreamRepositoriesModified": false,
+    "upstreamPushes": false,
+    "publicPublication": false
+  },
+  "overlays": [
+    {
+      "path": "sources/madeira/docs/wine-lgpl-provenance.md",
+      "reason": "Updated the heading to reflect adoption of the LGPL branch while preserving the explicit pending ownership confirmation.",
+      "originalWorktreeHash": "821bb699de20b6d1b3a5d41102d1dd1316ddc28fb4a3955bb6933a9e8d2a16e4",
+      "includedHash": "fc572f05e5562149251f806d6f721c0748c58debb00145f962a5e2a774398534"
+    },
+    {
+      "path": "sources/madeira/LICENSE-EXCEPTION.md",
+      "reason": "Clarified that the pinned Wine submodule is the LGPL branch and is outside the GPL converter exception; the earlier GPL-converted branch is not included.",
+      "originalWorktreeHash": "119b1e1d9f702ca857734156ed74a381f09c11694980fb0ff5e3c877cefc4f89",
+      "includedHash": "563b0be7334b913a19e6955e1f954fbfd1be43e64b531fbe40dd9ae1a34297c3"
+    },
+    {
+      "path": "sources/madeira/scripts/clone-upstream.ps1",
+      "reason": "Portable example path; removed machine-specific workspace path.",
+      "originalWorktreeHash": "0fcfc9eef9563d8f549c5369715c993c3f96baf4c965b86224a40586ab329bc4",
+      "includedHash": "956263bb3349d90993dfcae3632749ee96527f9f3891995bf9016f2c6291708e"
+    },
+    {
+      "path": "sources/madeira/scripts/package-trollstore.ps1",
+      "reason": "Removed machine-specific Storytold default; requires an explicit path.",
+      "originalWorktreeHash": "e1c016c88349f155cf3f1e515960afea69071f141374c2f7e623afa5daf9c579",
+      "includedHash": "a3bba51ad38628016fae4437d3062a456d2b51b6d4ce64d0093a3860c975fe1c"
+    },
+    {
+      "path": "sources/madeira/THIRD-PARTY-NOTICES.md",
+      "reason": "Reconciled the stale parent Wine license row with the pinned madeira-lgpl submodule and its branch-specific LGPL-2.1-or-later notice.",
+      "originalWorktreeHash": "aae5b79637bcdb5e0b72b1d41d77b9e15d81a0571f7bb815e1c33eb685de70f4",
+      "includedHash": "3bfb9051bb1897aa54f63b5ad373b62e3b8308d1db83ecebce83311e7113d915"
+    }
+  ]
+}

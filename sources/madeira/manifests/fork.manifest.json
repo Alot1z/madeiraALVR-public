@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "generated_at": "2026-10-19T19:15:21Z",
+  "fork": {
+    "owner": "Alot1z",
+    "repo": "madeira-trollstore",
+    "url": "https://github.com/Alot1z/madeira-trollstore",
+    "upstream": "https://github.com/willfaust/Madeira",
+    "license": "GPL-3.0-or-later with the Madeira Converter Exception",
+    "checkout": "the fork itself is the repository root; scripts/clone-upstream.ps1 creates an optional clean repo-upstream/ reference clone",
+    "upstream_commit": "279fd0f83170425db002fe25d6bd62f6355f497d",
+    "fork_commit": "279fd0f83170425db002fe25d6bd62f6355f497d",
+    "compare": "identical (0 ahead, 0 behind)",
+    "pushed": false,
+    "local_uncommitted": [
+      "README.md (pre-existing fork banner)",
+      "TROLLSTORE.md",
+      "trollstore/",
+      "scripts/",
+      "docs/",
+      "manifests/",
+      "artifacts/"
+    ]
+  },
+  "workspace": {
+    "builder": "builder/Dockerfile (storytold-ios-builder + ProcursusTeam/ldid)",
+    "scripts": {
+      "clone-upstream.ps1": "recursive upstream clone into repo-upstream/ (reference only)",
+      "sync-upstream.ps1": "fetch/report divergence; -Merge fast-forwards only",
+      "build-ipa.ps1": "Madeira.app -> IPA on macOS; refuses with the BUILDING.md missing-input list elsewhere",
+      "package-trollstore.ps1": "runs the container build for the PhotoCraft TrollStore IPA",
+      "verify-ipa.ps1": "host wrapper for scripts/verify-trollstore-ipa.py",
+      "status.ps1": "latest build per label + recomputed SHA-256, plus every sidecar file its manifest.json lists",
+      "verify-trollstore-ipa.py": "stdlib-only Mach-O/CodeDirectory/entitlements verifier"
+    },
+    "container_script": "scripts/container/build-trollstore-ipa.sh",
+    "docs": [
+      "docs/DEVICE-MATRIX.md",
+      "docs/MADEIRA-IPA-STATUS.md",
+      "docs/PHOTOCRAFT-TROLLSTORE.md",
+      "docs/UPSTREAM-STATE.md",
+      "docs/ARTIFACTS.md"
+    ]
+  },
+  "device_targets": [
+    {
+      "name": "iOS 15.5 (arm64e, A12+)",
+      "trollstore": "supported (14.0b2-16.6.1)",
+      "photocraft_trollstore_ipa": "installable; launch not device-tested",
+      "madeira": "not runnable (release minOS 17.0; JIT needs a debugger)"
+    },
+    {
+      "name": "iOS 15.5 (arm64, A11 or older)",
+      "trollstore": "unsupported (15.x bug is arm64e-only)",
+      "photocraft_trollstore_ipa": "binary compatible, no installer",
+      "madeira": "not runnable"
+    },
+    {
+      "name": "iOS 17.0 (arm64e)",
+      "trollstore": "supported",
+      "photocraft_trollstore_ipa": "installable",
+      "madeira": "installable; JIT via StikDebug/LocalDevVPN"
+    },
+    {
+      "name": "iOS 17.1+ / 26 / 27",
+      "trollstore": "unsupported",
+      "photocraft_trollstore_ipa": "sideload only",
+      "madeira": "sideload + debugger for JIT"
+    }
+  ],
+  "artifacts": [
+    {
+      "kind": "trollstore-ipa",
+      "repo": "photocraft",
+      "label": "0.10.0-f3fb5781ef43-trollstore15.5",
+      "path": "artifacts/ipa/0.10.0-f3fb5781ef43-trollstore15.5/PhotoCraft-TrollStore.ipa",
+      "manifest": "artifacts/ipa/0.10.0-f3fb5781ef43-trollstore15.5/manifest.json",
+      "verify": "artifacts/ipa/0.10.0-f3fb5781ef43-trollstore15.5/verify.json",
+      "log": "artifacts/ipa/0.10.0-f3fb5781ef43-trollstore15.5/build.log",
+      "bytes": 28060576,
+      "sha256": "22fb7685e1a76eb2632a56cbc972828e148d1b580dab88d7c99f01a45fb96d56",
+      "executable_bytes": 62660976,
+      "executable_sha256": "e773b1ccd3251799d5afbb395a896cf575bb8e55d04f5878027c590223cd9cb8",
+      "built_at": "2026-10-19T19:15:21Z",
+      "commit": "f3fb5781ef432aaeff42656865f9dcc9c94d17b3",
+      "target": "aarch64-apple-ios",
+      "target_device_ios": "15.5",
+      "min_ios": "15.5",
+      "bundle_id": "ai.storyteller.photocraft",
+      "executable": "PhotoCraft",
+      "arch": "arm64",
+      "macho": {
+        "cputype": 16777228,
+        "filetype": 2,
+        "platform": "iOS",
+        "minos": "15.5.0",
+        "sdk": "15.5.0"
+      },
+      "signature": {
+        "signer": "ProcursusTeam/ldid (pinned commit af86971ae72ec3ed3d0a699107c4e882324c941b)",
+        "command": "ldid -S<entitlements> -Cadhoc -Iai.storyteller.photocraft",
+        "identifier": "ai.storyteller.photocraft",
+        "team_id": "",
+        "flags": 2,
+        "adhoc": true,
+        "hash_type": "sha256",
+        "code_slots": 15180,
+        "code_slots_verified": 15180,
+        "code_slots_bad": [],
+        "entitlements": {
+          "get-task-allow": true
+        },
+        "bundle_code_resources": false,
+        "info_plist_slot": "zeroed (executable-only signature; TrollStore re-signs the bundle)",
+        "signature_bytes": 486560
+      },
+      "verified_by": "scripts/verify-trollstore-ipa.py (all 16 checks true, exit 0) + cargo test -p photocraft-ios --lib (22/22)",
+      "device_tested": false,
+      "platform_bridge": {
+        "source": "storytold/repos/photocraft/apps/photocraft-ios/src/ios.rs",
+        "implements": [
+          "open (Photos/Files)",
+          "save/export via share sheet",
+          "clipboard",
+          "preferences",
+          "touch shell (44 pt style, safe areas, command bar, modifier latches)"
+        ],
+        "not_implemented": [
+          "printing",
+          "screen sampling",
+          "beep",
+          "open-URL",
+          "folder picker"
+        ],
+        "runtime_tested": false,
+        "device_test_procedure": "storytold/docs/DEVICE-TEST.md"
+      },
+      "derived_from": {
+        "ipa": "storytold/artifacts/ios/photocraft/0.10.0-f3fb5781ef43/PhotoCraft.ipa",
+        "sha256": "4138919275074b8f18622aab3b108524a5a770ce15a44ba19c2d222cfa8e5a45",
+        "relation": "same source commit; relinked at -platform_version ios 15.5 and fakesigned for TrollStore"
+      },
+      "touch_ui": {
+        "source": "storytold/repos/photocraft/apps/photocraft-ios/src/touch.rs",
+        "commands_source": "storytold/repos/photocraft/apps/photocraft-ios/src/touch/commands.rs",
+        "implements": [
+          "44 pt bottom strip with alt/shift/command latches (panel; no overlap with status bar or canvas)",
+          "tabbed command sheet derived from menus::menu_items + shell_commands::SHELL_COMMANDS + TOOLS, filtered by menus::is_live, enabled by menus::is_enabled, invoked through menus::invoke",
+          "scrim stops above the strip: latches and Done stay tappable while the sheet is open",
+          "two-finger pan from the touch centroid as a wheel delta, with the open stroke released when the gesture begins and no button edge during the gesture",
+          "cancelled touch / PointerGone synthesises the missing pointer release",
+          "centroid rebased on finger-count changes (third finger, lift)",
+          "pan stays a pan with Zoom with Scroll Wheel on",
+          "44 pt rows and controls",
+          "safe-area insets"
+        ],
+        "unit_tests": "cargo test -p photocraft-ios --lib: 22 passed, 0 failed (host, exit 0)",
+        "device_tested": false,
+        "device_test_procedure": "storytold/docs/DEVICE-TEST.md section 6"
+      }
+    }
+  ],
+  "madeira_ipa": {
+    "built_here": false,
+    "reason": "app target is macOS/Xcode-only; BUILDING.md inputs absent",
+    "blockers": [
+      "macOS host with Xcode and xcodebuild",
+      "toolchains/llvm-ios-build and toolchains/llvm-host-build",
+      "research/GPTK/Metal Shader Converter 4.0 beta 2.pkg",
+      "app/Madeira/x86_64-vcruntime/ (Microsoft VC++ x64 runtime)",
+      "FEX/Wine/dxmt submodule commits documented as local-only",
+      "an Apple ID for signing"
+    ],
+    "upstream_release": {
+      "repo": "willfaust/Madeira",
+      "tag": "v0.1.3",
+      "published_at": "2026-10-03T16:49:54Z",
+      "asset": "Madeira-0.1.3.ipa",
+      "bytes": 145554426,
+      "sha256": "71e900cbc140778bd6fa67c1062821981ed98e6bfb674d853cfeefd6d242e1c0",
+      "hash_matches_published_sidecar": true,
+      "bundle_id": "com.willfaust.madeora",
+      "minimum_ios": "17.0",
+      "macho_minos": "17.0.0",
+      "sdk": "27.0.0",
+      "arch": "arm64",
+      "signature": "ad-hoc sha256, 5/5 code pages valid, Info.plist slot match",
+      "entitlements": {
+        "get-task-allow": true,
+        "com.apple.developer.kernel.increased-memory-limit": true
+      },
+      "jit_helper": "PlugIns/MadeiraJITHelper.appex",
+      "runs_on_ios_15_5": false
+    }
+  },
+  "boundaries": {
+    "commits": 0,
+    "pushes": 0,
+    "releases": 0,
+    "upstream_source_edits": 0,
+    "remote_state": "read via GitHub REST API only"
+  }
+}

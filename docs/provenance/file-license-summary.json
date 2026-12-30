@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-29T20:52:21.797Z",
+  "totalFiles": 14015,
+  "bySource": {
+    "madeira": 13199,
+    "alvr": 816
+  },
+  "byLicenseStatus": {
+    "mapped-by-license-evidence": 10368,
+    "review-required-mixed-component": 3647
+  },
+  "overlays": [
+    {
+      "path": "sources/madeira/docs/wine-lgpl-provenance.md",
+      "reason": "Updated the heading to reflect adoption of the LGPL branch while preserving the explicit pending ownership confirmation.",
+      "originalWorktreeHash": "821bb699de20b6d1b3a5d41102d1dd1316ddc28fb4a3955bb6933a9e8d2a16e4",
+      "includedHash": "fc572f05e5562149251f806d6f721c0748c58debb00145f962a5e2a774398534"
+    },
+    {
+      "path": "sources/madeira/LICENSE-EXCEPTION.md",
+      "reason": "Clarified that the pinned Wine submodule is the LGPL branch and is outside the GPL converter exception; the earlier GPL-converted branch is not included.",
+      "originalWorktreeHash": "119b1e1d9f702ca857734156ed74a381f09c11694980fb0ff5e3c877cefc4f89",
+      "includedHash": "563b0be7334b913a19e6955e1f954fbfd1be43e64b531fbe40dd9ae1a34297c3"
+    },
+    {
+      "path": "sources/madeira/scripts/clone-upstream.ps1",
+      "reason": "Portable example path; removed machine-specific workspace path.",
+      "originalWorktreeHash": "0fcfc9eef9563d8f549c5369715c993c3f96baf4c965b86224a40586ab329bc4",
+      "includedHash": "956263bb3349d90993dfcae3632749ee96527f9f3891995bf9016f2c6291708e"
+    },
+    {
+      "path": "sources/madeira/scripts/package-trollstore.ps1",
+      "reason": "Removed machine-specific Storytold default; requires an explicit path.",
+      "originalWorktreeHash": "e1c016c88349f155cf3f1e515960afea69071f141374c2f7e623afa5daf9c579",
+      "includedHash": "a3bba51ad38628016fae4437d3062a456d2b51b6d4ce64d0093a3860c975fe1c"
+    },
+    {
+      "path": "sources/madeira/THIRD-PARTY-NOTICES.md",
+      "reason": "Reconciled the stale parent Wine license row with the pinned madeira-lgpl submodule and its branch-specific LGPL-2.1-or-later notice.",
+      "originalWorktreeHash": "aae5b79637bcdb5e0b72b1d41d77b9e15d81a0571f7bb815e1c33eb685de70f4",
+      "includedHash": "3bfb9051bb1897aa54f63b5ad373b62e3b8308d1db83ecebce83311e7113d915"
+    }
+  ],
+  "unmapped": []
+}

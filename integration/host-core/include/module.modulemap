@@ -1,0 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+module MadeiraVRHostCore {
+    header "madeira_vr_host.h"
+    export *
+}

@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-29T17:31:36.740Z",
+  "directSubmodules": [
+    {
+      "path": "sources/madeira/FEX",
+      "url": "https://github.com/willfaust/FEX.git",
+      "branch": "ios-port-2607",
+      "commit": "f59cab95659e8add0c88f0c76ec1cf483c536dbf",
+      "vendored": true,
+      "status": "vendored-source-snapshot-without-nested-git-metadata"
+    },
+    {
+      "path": "sources/madeira/wine",
+      "url": "https://github.com/willfaust/wine.git",
+      "branch": "madeira-lgpl",
+      "commit": "9129e9684daaeae70da9435e7c6060e59392634e",
+      "vendored": true,
+      "status": "vendored-source-snapshot-without-nested-git-metadata"
+    },
+    {
+      "path": "sources/madeira/dxmt",
+      "url": "https://github.com/willfaust/dxmt.git",
+      "branch": "ios-port",
+      "commit": "128b297c6e9a00014408dc68b4c2c2373b5813de",
+      "vendored": true,
+      "status": "vendored-source-snapshot-without-nested-git-metadata"
+    },
+    {
+      "path": "sources/madeira/madeira-dock",
+      "url": "https://github.com/willfaust/madeira-dock.git",
+      "branch": "main",
+      "commit": "72558e416a390f3669457930f09a389e54f49556",
+      "vendored": true,
+      "status": "vendored-source-snapshot-without-nested-git-metadata"
+    },
+    {
+      "path": "sources/alvr/openvr",
+      "url": "https://github.com/ValveSoftware/openvr.git",
+      "commit": "0924064316de3effbcd1acf1e309182a2deb1c05",
+      "vendored": true,
+      "status": "vendored-source-snapshot-without-nested-git-metadata"
+    }
+  ],
+  "nestedSubmodules": [
+    {
+      "path": "sources/madeira/FEX/External/Catch2",
+      "url": "https://github.com/catchorg/Catch2.git",
+      "commit": "b3fb4b9feafcd8d91c5cb510a4775143fdbef02f",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/Vulkan-Headers",
+      "url": "https://github.com/KhronosGroup/Vulkan-Headers.git",
+      "commit": "450bd2232225d6c7728a4108055ac2e37cef6475",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/drm-headers",
+      "url": "https://github.com/FEX-Emu/drm-headers.git",
+      "commit": "3e49836995c1dcb3df709440ad2f270b569c6a5f",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/fex-gcc-target-tests-bins",
+      "url": "https://github.com/FEX-Emu/fex-gcc-target-tests-bins.git",
+      "commit": "442678a134e2d25e759c430cca32e06e9e142f1f",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/fex-gvisor-tests-bins",
+      "url": "https://github.com/FEX-Emu/fex-gvisor-tests-bins.git",
+      "commit": "71349ae6d14ac2e3e792730e240aecd8076cee6c",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/fex-posixtest-bins",
+      "url": "https://github.com/FEX-Emu/fex-posixtest-bins.git",
+      "commit": "9ae29638f8000c1603f16385ed1cf6c4c23ee414",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/fmt",
+      "url": "https://github.com/fmtlib/fmt.git",
+      "commit": "407c905e45ad75fc29bf0f9bb7c5c2fd3475976f",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/jemalloc_glibc",
+      "url": "https://github.com/FEX-Emu/jemalloc.git",
+      "commit": "8436195ad5e1bc347d9b39743af3d29abee59f06",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/range-v3",
+      "url": "https://github.com/ericniebler/range-v3.git",
+      "commit": "ca1388fb9da8e69314dda222dc7b139ca84e092f",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/rpmalloc",
+      "url": "https://github.com/willfaust/rpmalloc.git",
+      "commit": "812c2b9cf4310ffacf14e6b64066e78ab0c394b5",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/tracy",
+      "url": "https://github.com/wolfpld/tracy",
+      "commit": "650c98ece70da9e155e7ba1c2b3ee16004aae118",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/unordered_dense",
+      "url": "https://github.com/martinus/unordered_dense.git",
+      "commit": "3234af2c03549bc85656bfd3a86993bf1cd8aef1",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/vixl",
+      "url": "https://github.com/FEX-Emu/vixl.git",
+      "commit": "5f418449c48f6ca3ad37c47ec632f17a561c0580",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/xxhash",
+      "url": "https://github.com/Cyan4973/xxHash.git",
+      "commit": "e626a72bc2321cd320e953a0ccf1584cad60f363",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/External/zydis",
+      "url": "https://github.com/zyantific/zydis.git",
+      "commit": "9bfadd6a55fc92dbd37fa3ba089bf8b36622df4f",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/FEX/Source/Common/cpp-optparse",
+      "url": "https://github.com/Sonicadvance1/cpp-optparse",
+      "commit": "9f94388a339fcbb0bc95c17768eb786c85988f6e",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/dxmt/external/nvapi",
+      "url": "https://github.com/NVIDIA/nvapi.git",
+      "commit": "d08488fcc82eef313b0464db37d2955709691e94",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    },
+    {
+      "path": "sources/madeira/dxmt/include/native/directx",
+      "url": "https://github.com/misyltoad/mingw-directx-headers",
+      "commit": "9df86f2341616ef1888ae59919feaa6d4fad693d",
+      "vendored": false,
+      "status": "gitlink-only-not-vendored",
+      "note": "Gitlink and URL are recorded in the source snapshot; content is not vendored in this first delivery."
+    }
+  ]
+}

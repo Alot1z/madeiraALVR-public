@@ -1,0 +1,44 @@
+# Apple build output
+.build/
+.swiftpm/
+DerivedData/
+/build/
+/dist/
+*.xcarchive/
+*.dSYM/
+*.xcuserstate
+xcuserdata/
+
+# Rust and native build output
+target/
+*.o
+*.a
+*.dylib
+*.so
+*.dll
+*.exe
+
+# Node and tooling output
+node_modules/
+.cache/
+.turbo/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.mobileprovision
+*.provisionprofile
+*.key
+*.p8
+*.keystore
+*.jks
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
